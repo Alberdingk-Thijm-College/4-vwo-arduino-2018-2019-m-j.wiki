@@ -1,0 +1,1 @@
+Ons PO is een stoplicht met autowegen maar er is natuurlijk ook een voetgangerspad. Als de voetgangers op een knopje drukken wordt hu stoplicht in de roulatie gezet.
